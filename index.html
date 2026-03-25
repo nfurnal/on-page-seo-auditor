@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>On-Page SEO Auditor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">On-Page SEO Auditor</p>
+          <h1>Audit any live page and get fast, practical on-page SEO recommendations.</h1>
+          <p class="hero-text">
+            Review a page URL for core SEO fundamentals like title tags, meta descriptions,
+            headings, indexability, internal linking, image alt text, copy depth, and keyword
+            placement. The audit stays focused on what is happening on the page itself.
+          </p>
+        </div>
+
+        <aside class="scoreboard">
+          <div class="score-card">
+            <span class="score-label">Audit Score</span>
+            <strong id="visibilityScore">0%</strong>
+          </div>
+          <div class="score-card">
+            <span class="score-label">Keyword Match</span>
+            <strong id="mentionShare">0%</strong>
+          </div>
+          <div class="score-card">
+            <span class="score-label">Content Depth</span>
+            <strong id="citationShare">0%</strong>
+          </div>
+          <div class="score-card">
+            <span class="score-label">Pages Audited</span>
+            <strong id="trackedKeywordsCount">0</strong>
+          </div>
+        </aside>
+      </header>
+
+      <main class="grid">
+        <section class="panel audit-panel">
+          <div class="panel-head">
+            <h2>On-Page SEO Auditor</h2>
+            <p>Enter a live page URL to review core on-page SEO signals and get high-level recommendations.</p>
+          </div>
+
+          <form id="pageAuditForm" class="control-form">
+            <div class="three-up">
+              <label>
+                Page URL
+                <input
+                  id="pageAuditUrlInput"
+                  name="pageAuditUrl"
+                  type="url"
+                  placeholder="https://example.com/blog/seo-guide"
+                  required
+                />
+              </label>
+
+              <label>
+                Target keyword
+                <input
+                  id="pageAuditKeywordInput"
+                  name="pageAuditKeyword"
+                  type="text"
+                  placeholder="Optional but helpful"
+                />
+              </label>
+
+              <label>
+                Review scope
+                <input value="Strictly on-page SEO" disabled />
+              </label>
+            </div>
+
+            <div class="action-row">
+              <button type="submit" class="primary-button">Audit page</button>
+            </div>
+            <p id="pageAuditStatus" class="status-text">
+              Enter a page URL to review title tags, headings, copy depth, links, indexability, and image alt coverage.
+            </p>
+          </form>
+        </section>
+
+        <section class="panel audit-summary-panel">
+          <div class="panel-head">
+            <h2>Audit Summary</h2>
+            <p>Snapshot of the page's most important on-page SEO signals.</p>
+          </div>
+          <div id="pageAuditSummaryBoard" class="summary-grid empty-state">Page audit details will appear here.</div>
+        </section>
+
+        <section class="panel audit-recommendation-panel">
+          <div class="panel-head">
+            <h2>On-Page Recommendations</h2>
+            <p>High-level suggestions generated only from the page itself and its markup.</p>
+          </div>
+          <div id="pageAuditRecommendationBoard" class="outline-board empty-state">Audit recommendations will appear here.</div>
+        </section>
+
+        <section class="panel heading-tree-panel">
+          <div class="panel-head">
+            <h2>Heading Tree</h2>
+            <p>Visual breakdown of the page's heading order so you can quickly spot structure gaps and jumps.</p>
+          </div>
+          <div id="pageAuditHeadingTreeBoard" class="outline-board empty-state">Heading structure will appear here after an audit.</div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
